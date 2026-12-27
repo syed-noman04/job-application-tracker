@@ -1,0 +1,31 @@
+.modal{
+    position: absolute;
+    padding: 32px;
+    border: 1px solid black;
+    top: 50%;
+    left: 50%;
+    background-color: rgb(234, 234, 234);
+    transform: translate(-50%, -50%);
+}
+.modal-top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+.form-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.form-inputs label input {
+    width: 94%;
+    padding: 6px;
+}
+.cross{
+    border: none;
+}
+.cancel, .save{
+    padding: 4px;
+    background-color: aliceblue;
+    border: 1px solid black;
+}

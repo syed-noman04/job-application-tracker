@@ -1,0 +1,12 @@
+.applications-heading{
+    margin-bottom: 12px;
+}
+.applications-section{
+    width: 1000px;
+    margin: 36px;
+}
+.applications-heading-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

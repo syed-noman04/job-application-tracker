@@ -1,0 +1,33 @@
+nav{
+    height: var(--navbar-height);
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+    height: 36px;
+}
+.account{
+    height: 26px;
+    width: 26px;
+    padding: 6px;
+}
+.account-button{
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.header-details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.logo-details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}

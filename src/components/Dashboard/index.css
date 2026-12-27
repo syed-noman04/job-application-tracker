@@ -1,0 +1,7 @@
+.dashboard-section{
+    min-width: calc(100vw - 300px);
+    margin: 24px;
+}
+.dashboard-heading > p{
+    margin: 10px 0px;
+}
